@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online Saya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TOKO SAYA</h1>
+        <p>Selamat datang di toko online kami!</p>
+
+        <button onclick="lihatKeranjang()">
+            🛒 Keranjang (<span id="jumlah">0</span>)
+        </button>
+    </header>
+
+    <main>
+        <h2>Produk Terbaru</h2>
+
+        <div class="produk">
+
+            <div class="card">
+                <img src="https://placehold.co/300x200?text=keychain">
+                <h3>keychain</h3>
+                <p>Rp10.000</p>
+                <button onclick="tambahProduk('keychain', 10000)">
+                    Beli Sekarang
+                </button>
+            </div>
+
+            <div class="card">
+                <img src="https://placehold.co/300x200?text=Hoodie">
+                <h3>Hoodie Keren</h3>
+                <p>Rp150.000</p>
+                <button onclick="tambahProduk('Hoodie Keren', 150000)">
+                    Beli Sekarang
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Toko Saya. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
